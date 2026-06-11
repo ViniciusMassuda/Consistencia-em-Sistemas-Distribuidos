@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+
+  node1:
+    build: ./node1
+    container_name: node1
+    environment:
+      - NODE_NAME=node1
+    ports:
+      - "5001:5000"
+
+  node2:
+    build: ./node2
+    container_name: node2
+    environment:
+      - NODE_NAME=node2
+    ports:
+      - "5002:5000"
+
+  node3:
+    build: ./node3
+    container_name: node3
+    environment:
+      - NODE_NAME=node3
+    ports:
+      - "5003:5000"
